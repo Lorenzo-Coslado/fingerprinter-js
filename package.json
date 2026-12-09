@@ -139,7 +139,7 @@
     "url": "https://github.com/sponsors/Lorenzo-Coslado"
   },
   "overrides": {
-    "minimatch": "^11.0.5"
+    "minimatch": "^11.0.12"
   },
   "typesVersions": {
     "*": {
